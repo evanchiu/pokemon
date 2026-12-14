@@ -1,0 +1,76 @@
+{
+  "_about": [
+    "Overrides for flags derived from PokeAPI encounter data (scripts/lib/derive.js), keyed by national number.",
+    "A field given here replaces the derived value: versionExclusive (a version id or null), oneTime, unobtainable.",
+    "Derived flags were compared with Serebii's exclusives and unobtainable pages; entries here fix the differences that are species-level (form-only differences such as Gigantamax or regional forms are ignored).",
+    "note: shown in the tooltip. source: URLs checked. verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "derivedUnobtainable": false,
+  "species": {
+    "88": {
+      "name": "Grimer",
+      "versionExclusive": null,
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "89": {
+      "name": "Muk",
+      "versionExclusive": null,
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "109": {
+      "name": "Koffing",
+      "versionExclusive": null,
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "110": {
+      "name": "Weezing",
+      "versionExclusive": null,
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "335": {
+      "name": "Zangoose",
+      "versionExclusive": "omega-ruby",
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "336": {
+      "name": "Seviper",
+      "versionExclusive": "alpha-sapphire",
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "337": {
+      "name": "Lunatone",
+      "versionExclusive": "alpha-sapphire",
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "338": {
+      "name": "Solrock",
+      "versionExclusive": "omega-ruby",
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/exclusives.shtml"
+      ]
+    },
+    "385": {
+      "name": "Jirachi",
+      "unobtainable": true,
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/omegarubyalphasapphire/unobtainable.shtml"
+      ]
+    }
+  }
+}

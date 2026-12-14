@@ -1,0 +1,263 @@
+/* Dex Box Planner (from local-dex). Scoped to .tool-dex-box-planner; the palette, hero
+   and fonts come from the site stylesheet. */
+
+.tool-dex-box-planner {
+  /* Pokédex letters, by the dex's position in the game (first, second, third).
+     Every badge carries a letter, so color is never the only cue. */
+  --dex0: #ff8a65;
+  --dex1: #5fd08e;
+  --dex2: #6cb6ff;
+  /* Version triangles; index.js sets --v0/--v1 (and their ink) per game. */
+  --v0: #d63a3a; --v0-ink: #fff;
+  --v1: #8a4fd6; --v1-ink: #fff;
+  --cols: 6;
+
+  --slot: 84px;
+
+  .stats { display:flex; flex-wrap:wrap; justify-content:center; gap:12px 40px; margin-top:28px; }
+  .stats div { display:flex; flex-direction:column-reverse; align-items:center; }
+  .stats dd { font-family:'Bebas Neue',sans-serif; font-size:40px; line-height:1; color:var(--heading); }
+  .stats dt { font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--muted); }
+
+  /* ── Sticky toolbar: search + box jump links ────────────────────────────── */
+
+  .toolbar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px;
+    padding: 12px 24px;
+    background: rgba(27, 17, 48, 0.92);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: var(--site-header-h); z-index: 100;
+    backdrop-filter: blur(8px);
+  }
+  .game-picker { display:flex; align-items:center; gap:10px; flex: 0 1 auto; min-width: 0; }
+  .game-picker label { font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+  .game-picker select {
+    min-width: 0; max-width: 100%;
+    font: inherit; font-size: 14px; font-weight: 600;
+    color: var(--heading); background: var(--bg);
+    border: 1px solid var(--accent); border-radius: 20px;
+    padding: 6px 34px 6px 14px;
+    appearance: none; cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--accent) 50%), linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+    background-position: calc(100% - 18px) 55%, calc(100% - 13px) 55%;
+    background-size: 5px 5px; background-repeat: no-repeat;
+  }
+  .game-picker select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .game-picker optgroup { color: var(--muted); }
+  .game-picker option { color: var(--text); background: var(--surface); }
+  .search { display:flex; align-items:center; gap:12px; flex: 1 1 320px; }
+  .search input {
+    flex: 1; min-width: 0;
+    font: inherit; font-size: 14px; font-weight: 400;
+    color: var(--text); background: var(--bg);
+    border: 1px solid var(--border); border-radius: 20px;
+    padding: 6px 16px;
+  }
+  .search input::placeholder { color: var(--muted); opacity: 0.7; }
+  .search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  .search-status { font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+  .box-nav { display:flex; gap:6px; flex-wrap:wrap; justify-content:center; }
+  .box-nav a {
+    font-family:'Bebas Neue',sans-serif; font-size:14px; letter-spacing:0.08em;
+    color:var(--muted); text-decoration:none;
+    min-width: 30px; text-align: center;
+    padding:3px 8px; border-radius:20px; border:1px solid var(--border);
+    transition:all 0.2s;
+  }
+  .box-nav a:hover, .box-nav a:focus-visible { color:var(--accent); border-color:var(--accent); background:rgba(var(--accent-rgb),0.06); }
+
+  main { max-width:1720px; margin:0 auto; padding:40px 24px 120px; }
+
+  /* ── Filter / legend panel ──────────────────────────────────────────────── */
+
+  .panel {
+    display: grid; grid-template-columns: 1fr 1fr;
+    border-radius: 16px; border: 1px solid var(--border); background: var(--card);
+    margin-bottom: 40px; overflow: hidden;
+  }
+  .panel-col { padding: 24px 28px; border-right: 1px solid var(--border); }
+  .panel-col:last-child { border-right: none; }
+
+  .col-label { font-size:10px; letter-spacing:0.25em; text-transform:uppercase; color:var(--accent); margin-bottom:14px; font-weight:600; }
+
+  .control-group { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; }
+  .control-name { font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); min-width:64px; }
+
+  .chip {
+    display:inline-flex; align-items:center; gap:5px;
+    font: inherit; font-size:12px; font-weight:400; color:var(--muted);
+    background: transparent; cursor: pointer;
+    padding:4px 12px 4px 8px; border-radius:20px; border:1px solid var(--border);
+    transition: all 0.2s;
+  }
+  .chip:hover { border-color: var(--accent); }
+  .chip[aria-pressed="true"] { color: var(--text); background: rgba(var(--accent-rgb),0.12); border-color: var(--accent); }
+  .chip[aria-pressed="true"]::after { content: '✓'; color: var(--accent); font-weight: 600; }
+  .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* "IX" generation tag, styled after poke-regions' gen badge */
+  .gen-badge {
+    display:inline-flex; align-items:center; justify-content:center; height:16px;
+    font-size:9px; font-weight:600; letter-spacing:0.06em; padding:0 5px; border-radius:4px;
+    background:rgba(var(--accent-rgb),0.12); color:var(--accent); border:1px solid rgba(var(--accent-rgb),0.25);
+  }
+
+  .legend ul { list-style:none; display:flex; flex-direction:column; gap:8px; font-size:12px; }
+  .legend li { display:flex; align-items:center; gap:4px; }
+  .legend-text { margin-left: 6px; }
+  .legend-nums {
+    display:inline-flex; gap:6px; flex-shrink:0;
+    font-size:9px; color:var(--muted); font-variant-numeric:tabular-nums;
+    padding:2px 6px; border-radius:4px; border:1px solid var(--border); background:var(--surface);
+  }
+
+  /* ── Pokédex letters and badges ─────────────────────────────────────────── */
+
+  .dex-letter { font-weight: 600; text-decoration: none; }
+  .dex-letter.d-0, .d-0 .dex-letter { color: var(--dex0); }
+  .dex-letter.d-1, .d-1 .dex-letter { color: var(--dex1); }
+  .dex-letter.d-2, .d-2 .dex-letter { color: var(--dex2); }
+
+  /* Version letters, 1× and ⇄ are corner bookmarks: right triangles tucked into the slot's top
+     corners (and shown inline as small triangles in the chips and legend). */
+  .flag {
+    --size: 18px;
+    display: inline-block; position: relative; flex-shrink: 0;
+    width: var(--size); height: var(--size);
+    font-family: 'DM Sans', sans-serif; font-size: 8px; font-weight: 600; line-height: 1;
+    color: #fff;
+  }
+  .flag-tr { clip-path: polygon(0 0, 100% 0, 100% 100%); text-align: right; padding: 2px 3px 0 0; }
+  .flag-tl { clip-path: polygon(0 0, 100% 0, 0 100%); text-align: left; padding: 3px 0 0 2px; font-size: 7px; }
+  .flag-once { background: var(--heading); color: var(--bg); letter-spacing: -0.02em; }
+  .flag-trade { background: #6b5a8e; color: #fff; font-size: 9px; }
+  .flag.wide { font-size: 7px; letter-spacing: -0.04em; }
+  /* Labels sit near each triangle's centroid, clear of the corner and the diagonal. */
+  .slot > .flag { --size: 34px; position: absolute; top: 0; z-index: 1; font-size: 10px; }
+  .slot > .flag-tr { right: 0; padding: 6px 7px 0 0; }
+  .slot > .flag-tl { left: 0; padding: 6px 0 0 5px; }
+  .slot > .flag-trade { font-size: 12px; padding: 3px 0 0 4px; }
+  .slot > .flag.wide { font-size: 9px; padding: 6px 5px 0 0; }
+
+  .v-0 { background: var(--v0); color: var(--v0-ink); }
+  .v-1 { background: var(--v1); color: var(--v1-ink); }
+
+  /* ── Boxes ──────────────────────────────────────────────────────────────── */
+
+  .boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, calc(var(--slot) * var(--cols) + 60px)), 1fr));
+    gap: 24px;
+    align-items: start;
+  }
+
+  .box {
+    scroll-margin-top: 80px; /* plus the site header, via html { scroll-padding-top } */
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+  }
+  .box:hover { box-shadow: 0 16px 60px var(--shadow); }
+  .box:target { border-color: var(--accent); }
+
+  .box-header {
+    display:flex; align-items:baseline; gap:12px;
+    padding: 12px 18px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .box-header::before { content:''; position:absolute; inset:0; opacity:0.07; background:linear-gradient(135deg, var(--accent), #8a4fd6); pointer-events:none; }
+  .box-title { font-family:'Bebas Neue',sans-serif; font-weight:400; font-size:28px; letter-spacing:0.04em; color:var(--heading); line-height:1; }
+  .box-meta { font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+  .box-grid {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    gap: 6px;
+    padding: 14px;
+  }
+
+  .slot {
+    position: relative;
+    display: flex; flex-direction: column; align-items: stretch;
+    min-width: 0;
+    padding: 3px 3px 4px;
+    background: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden; /* clips the corner flags to the rounded corners */
+    transition: border-color 0.2s, background 0.2s, opacity 0.2s;
+    scroll-margin: 100px;
+  }
+  .slot:hover { border-color: var(--accent); background: rgba(var(--accent-rgb),0.08); }
+
+  /* Sprites stand on the bottom of the slot; main.js trims each sprite's empty rows. */
+  .sprite { position: relative; aspect-ratio: 1; overflow: hidden; display:flex; align-items:flex-end; justify-content:center; }
+  .sprite img { width: 100%; height: 100%; object-fit: contain; object-position: bottom; image-rendering: pixelated; opacity: 0; transition: opacity 0.2s; }
+  .sprite img.ready { opacity: 1; }
+  .sprite .fallback { align-self: center; font-family:'Bebas Neue',sans-serif; font-size: 28px; color: var(--muted); }
+
+
+  .slot-name {
+    font-size: 10.5px; font-weight: 400; color: var(--text);
+    line-height: 1.2; text-align: center; margin-top: 2px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .slot-nums {
+    display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 4px;
+    font-size: 9px; color: var(--muted); line-height: 1.25; font-variant-numeric: tabular-nums;
+  }
+  .slot-nums .reg { margin-left: auto; }
+
+  /* Let's Go keeps everything in one big Pokémon Box: let it fill the page. */
+  .boxes.single { grid-template-columns: 1fr; }
+  .boxes.single .box-grid { grid-template-columns: repeat(auto-fill, minmax(var(--slot), 1fr)); }
+
+  /* Filters dim everything outside them */
+  .slot.dim { opacity: 0.18; filter: grayscale(1); }
+
+  /* Search */
+  .slot.hit { border-color: var(--accent); opacity: 1; filter: none; }
+  .slot.current { box-shadow: 0 0 0 3px var(--accent), 0 0 24px rgba(var(--accent-rgb),0.45); z-index: 2; }
+  @media (prefers-reduced-motion: no-preference) {
+    .slot.current { animation: dex-box-planner-pulse 1.2s ease-out 2; }
+  }
+
+  /* ── Responsive ─────────────────────────────────────────────────────────── */
+
+  @media (max-width: 768px) {
+    .hero { padding: 40px 20px 32px; }
+    .stats dd { font-size: 30px; }
+    .toolbar { padding: 10px 12px; }
+    .box-nav { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; width: 100%; padding-bottom: 2px; }
+    .panel { grid-template-columns: 1fr; }
+    .panel-col { border-right: none; border-bottom: 1px solid var(--border); padding: 18px 20px; }
+    .panel-col:last-child { border-bottom: none; }
+    main { padding: 24px 10px 80px; }
+    .box-grid { gap: 4px; padding: 8px; }
+    .box-header { padding: 10px 12px; }
+    .slot { padding: 2px 2px 3px; border-width: 1.5px; border-radius: 8px; }
+    .box-meta { display: none; }
+  }
+
+  @media (max-width: 480px) {
+    .slot-name { font-size: 9px; }
+    .slot-nums { font-size: 8px; justify-content: center; }
+    .slot-nums .reg { margin-left: 0; }
+    .slot > .flag { --size: 26px; font-size: 8px; }
+    .slot > .flag-tr { padding: 4px 5px 0 0; }
+    .slot > .flag-tl { padding: 4px 0 0 3px; }
+    .slot > .flag-trade { font-size: 10px; padding: 2px 0 0 3px; }
+    .slot > .flag.wide { font-size: 7px; padding: 4px 3px 0 0; }
+    .boxes.single .box-grid { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
+  }
+}
+
+@keyframes dex-box-planner-pulse {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}

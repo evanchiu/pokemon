@@ -1,0 +1,308 @@
+/* Type Match (from poke-type-match). Scoped to .tool-type-match and themed
+   with the site palette; type colors come from data/type-icons.json. The
+   layout fills the screen below the site header. */
+
+.tool-type-match {
+  --tm-height: calc(100vh - var(--site-header-h));
+  --tm-height: calc(100dvh - var(--site-header-h));
+
+  button {
+    font: inherit;
+    color: inherit;
+  }
+
+  .app-shell {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: var(--tm-height);
+    width: 100%;
+  }
+
+  .side {
+    display: flex;
+    flex-direction: column;
+    height: var(--tm-height);
+    gap: clamp(1px, 0.3vh, 4px);
+    padding: clamp(2px, 0.8vh, 8px);
+    overflow: hidden;
+  }
+
+  .type-button,
+  .random-button {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(2px, 1vw, 8px);
+    border: 2px solid transparent;
+    border-radius: clamp(4px, 1vh, 10px);
+    cursor: pointer;
+    padding: 0 clamp(2px, 1vw, 10px);
+    overflow: hidden;
+    transition: transform 120ms ease, border-color 120ms ease, opacity 120ms ease;
+  }
+
+  .type-button {
+    background: var(--type-bg, var(--surface));
+    color: #fff;
+    opacity: 0.7;
+  }
+
+  .type-button:hover,
+  .type-button:focus-visible {
+    opacity: 0.92;
+  }
+
+  .type-button.is-selected {
+    opacity: 1;
+    border-color: #fff;
+    transform: scale(1.03);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  .random-button {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+  }
+
+  .random-button:hover,
+  .random-button:focus-visible {
+    border-color: var(--accent);
+  }
+
+  .type-icon {
+    width: clamp(12px, min(3.6vh, 6vw), 30px);
+    height: clamp(12px, min(3.6vh, 6vw), 30px);
+    flex-shrink: 0;
+  }
+
+  .type-label {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: clamp(0.55rem, 1.5vh, 0.95rem);
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+
+  .random-icon {
+    font-size: clamp(0.7rem, 2vh, 1.1rem);
+  }
+
+  /* Center match button + results overlay */
+  .center-stage {
+    position: fixed;
+    inset: var(--site-header-h) 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 25;
+  }
+
+  .match-button {
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: clamp(84px, 22vw, 130px);
+    height: clamp(84px, 22vw, 130px);
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, var(--accent2), var(--accent));
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 40px rgba(var(--accent-rgb), 0.25);
+  }
+
+  .match-button:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 3px;
+  }
+
+  .match-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+
+  .match-count {
+    font-family: var(--display);
+    font-size: clamp(2rem, 9vw, 3.2rem);
+    font-weight: 400;
+    line-height: 0.9;
+  }
+
+  .match-label {
+    font-size: clamp(0.6rem, 2.4vw, 0.8rem);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+    opacity: 0.9;
+  }
+
+  .results-backdrop {
+    position: fixed;
+    inset: var(--site-header-h) 0 0 0;
+    background: rgba(10, 5, 18, 0.75);
+    z-index: 20;
+  }
+
+  .results-panel {
+    position: fixed;
+    inset: calc(var(--site-header-h) + 3vh) 4vw 4vh;
+    z-index: 21;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    pointer-events: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  }
+
+  .results-panel[hidden] {
+    display: none;
+  }
+
+  .results-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+
+  .results-header h2 {
+    margin: 0;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 1.8rem;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    color: var(--heading);
+  }
+
+  .close-button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1rem;
+    line-height: 1;
+  }
+
+  .close-button:hover {
+    background: rgba(255, 255, 255, 0.18);
+  }
+
+  .results-body {
+    padding: 1rem 1.25rem 1.5rem;
+    overflow-y: auto;
+  }
+
+  .results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .pokemon-card {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.6rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+
+  .pokemon-card:hover {
+    border-color: var(--accent);
+  }
+
+  .pokemon-card img {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    object-fit: contain;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+  }
+
+  .pokemon-info strong {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+
+  .pokemon-types {
+    display: flex;
+    gap: 4px;
+    margin-top: 4px;
+  }
+
+  .type-chip {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--type-bg, var(--surface));
+  }
+
+  .type-chip .type-icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .empty-state {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  @media (max-height: 480px) {
+    .type-label {
+      display: none;
+    }
+  }
+
+  @media (min-width: 700px) {
+    .app-shell {
+      grid-template-columns: minmax(170px, 1fr) minmax(300px, 460px) minmax(170px, 1fr);
+    }
+
+    .center-stage {
+      position: static;
+      height: var(--tm-height);
+      flex-direction: column;
+      padding: 1.5rem 1rem;
+      gap: 1rem;
+      pointer-events: auto;
+    }
+
+    .results-backdrop {
+      display: none;
+    }
+
+    .results-panel {
+      position: static;
+      inset: auto;
+      width: 100%;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+  }
+}

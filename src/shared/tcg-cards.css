@@ -1,0 +1,75 @@
+/* The Pokémon TCG card grid and tile, shared by TCG Browse and Decklist (src/shared/tcg.js). */
+
+.tcg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.25rem;
+  padding: 1.5rem;
+  max-width: 1720px;
+  margin: 0 auto;
+}
+/* A card's corners are rounded by 5.05% of its width, so the tile's are too:
+   the tile is a size container, and its body sizes the radius in cqw. The
+   1px border sits outside the image, so the image's corners line up with it. */
+.tcg-card {
+  --corner: 5.05cqw;
+  position: relative;
+  container-type: inline-size;
+  transition: transform 0.15s ease;
+}
+.tcg-card-body {
+  position: relative;
+  height: 100%;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--corner) + 1px);
+  overflow: hidden;
+  transition: box-shadow 0.15s ease, border-color 0.15s;
+}
+.tcg-card:hover { transform: scale(1.2); z-index: 2; }
+.tcg-card:hover .tcg-card-body { border-color: var(--accent); box-shadow: 0 16px 60px var(--shadow); }
+@media (prefers-reduced-motion: reduce) { .tcg-card:hover { transform: none; } }
+.tcg-card img { width: 100%; height: auto; display: block; aspect-ratio: 733 / 1024; border-radius: 5.05% / 3.62%; }
+.tcg-card-missing {
+  aspect-ratio: 733 / 1024;
+  border-radius: 5.05% / 3.62%;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+  font-family: var(--display);
+  font-size: 1.4rem;
+  color: var(--muted);
+  background: repeating-linear-gradient(135deg, var(--surface) 0 12px, var(--bg) 12px 24px);
+}
+.tcg-card-qty {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  min-width: 2.2em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(10, 6, 20, 0.85);
+  border: 1px solid var(--accent);
+  color: var(--heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.tcg-card-info { padding: 0.5rem 0.6rem; }
+.tcg-card-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin-bottom: 0.2rem;
+}
+.tcg-card-name { font-size: 0.95rem; font-weight: 600; color: var(--heading); }
+.tcg-card-reg { font-size: 0.7rem; color: var(--accent); font-weight: 600; flex-shrink: 0; }
+.tcg-card-meta { color: var(--muted); font-size: 0.65rem; }
+
+@media (max-width: 600px) {
+  .tcg-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; padding: 0.75rem; }
+  .tcg-card:hover { transform: none; }
+}

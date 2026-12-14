@@ -1,0 +1,139 @@
+{
+  "_about": [
+    "Hand-maintained flags, keyed by national number. PokeAPI has no encounter data for this game, so nothing is derived.",
+    "versionExclusive (a version id or null), oneTime, unobtainable; note shown in the tooltip; source: URLs checked; verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "198": {
+      "name": "Murkrow",
+      "versionExclusive": "brilliant-diamond",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "200": {
+      "name": "Misdreavus",
+      "versionExclusive": "shining-pearl",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "408": {
+      "name": "Cranidos",
+      "versionExclusive": "brilliant-diamond",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "409": {
+      "name": "Rampardos",
+      "versionExclusive": "brilliant-diamond",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "410": {
+      "name": "Shieldon",
+      "versionExclusive": "shining-pearl",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "411": {
+      "name": "Bastiodon",
+      "versionExclusive": "shining-pearl",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "429": {
+      "name": "Mismagius",
+      "versionExclusive": "shining-pearl",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "430": {
+      "name": "Honchkrow",
+      "versionExclusive": "brilliant-diamond",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "431": {
+      "name": "Glameow",
+      "versionExclusive": "shining-pearl",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "432": {
+      "name": "Purugly",
+      "versionExclusive": "shining-pearl",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "434": {
+      "name": "Stunky",
+      "versionExclusive": "brilliant-diamond",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "435": {
+      "name": "Skuntank",
+      "versionExclusive": "brilliant-diamond",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "480": {
+      "name": "Uxie",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      ]
+    },
+    "481": {
+      "name": "Mesprit",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      ]
+    },
+    "482": {
+      "name": "Azelf",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/legendary.shtml"
+      ]
+    },
+    "483": {
+      "name": "Dialga",
+      "versionExclusive": "brilliant-diamond",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "484": {
+      "name": "Palkia",
+      "versionExclusive": "shining-pearl",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/exclusives.shtml"
+      ]
+    },
+    "490": {
+      "name": "Manaphy",
+      "unobtainable": true,
+      "note": "Not obtainable in-game",
+      "verify": "No in-game source found; assumed event or Pokémon HOME only",
+      "source": [
+        "https://www.serebii.net/brilliantdiamondshiningpearl/unobtainable.shtml"
+      ]
+    }
+  }
+}

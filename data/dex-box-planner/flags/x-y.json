@@ -1,0 +1,195 @@
+{
+  "_about": [
+    "Overrides for flags derived from PokeAPI encounter data (scripts/lib/derive.js), keyed by national number.",
+    "A field given here replaces the derived value: versionExclusive (a version id or null), oneTime, unobtainable.",
+    "Derived flags were compared with Serebii's exclusives and unobtainable pages; entries here fix the differences that are species-level (form-only differences such as Gigantamax or regional forms are ignored).",
+    "note: shown in the tooltip. source: URLs checked. verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "90": {
+      "name": "Shellder",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "91": {
+      "name": "Cloyster",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "127": {
+      "name": "Pinsir",
+      "versionExclusive": "x",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "142": {
+      "name": "Aerodactyl",
+      "unobtainable": false,
+      "oneTime": false,
+      "note": "Revive the Old Amber from Glittering Cave; breedable",
+      "source": [
+        "https://www.serebii.net/xy/unobtainable.shtml"
+      ]
+    },
+    "144": {
+      "name": "Articuno",
+      "note": "Only one of the three birds roams per save, decided by your starter",
+      "source": [
+        "https://www.serebii.net/xy/legendary.shtml"
+      ]
+    },
+    "145": {
+      "name": "Zapdos",
+      "note": "Only one of the three birds roams per save, decided by your starter",
+      "source": [
+        "https://www.serebii.net/xy/legendary.shtml"
+      ]
+    },
+    "146": {
+      "name": "Moltres",
+      "note": "Only one of the three birds roams per save, decided by your starter",
+      "source": [
+        "https://www.serebii.net/xy/legendary.shtml"
+      ]
+    },
+    "214": {
+      "name": "Heracross",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "246": {
+      "name": "Larvitar",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "247": {
+      "name": "Pupitar",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "248": {
+      "name": "Tyranitar",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "261": {
+      "name": "Poochyena",
+      "versionExclusive": "x",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "262": {
+      "name": "Mightyena",
+      "versionExclusive": "x",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "309": {
+      "name": "Electrike",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "310": {
+      "name": "Manectric",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "509": {
+      "name": "Purrloin",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "510": {
+      "name": "Liepard",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "538": {
+      "name": "Throh",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "539": {
+      "name": "Sawk",
+      "versionExclusive": "x",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "682": {
+      "name": "Spritzee",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "683": {
+      "name": "Aromatisse",
+      "versionExclusive": "y",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "684": {
+      "name": "Swirlix",
+      "versionExclusive": "x",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "685": {
+      "name": "Slurpuff",
+      "versionExclusive": "x",
+      "source": [
+        "https://www.serebii.net/xy/exclusives.shtml"
+      ]
+    },
+    "719": {
+      "name": "Diancie",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/xy/unobtainable.shtml"
+      ]
+    },
+    "720": {
+      "name": "Hoopa",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/xy/unobtainable.shtml"
+      ]
+    },
+    "721": {
+      "name": "Volcanion",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/xy/unobtainable.shtml"
+      ]
+    }
+  }
+}

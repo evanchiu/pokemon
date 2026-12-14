@@ -1,0 +1,29 @@
+{
+  "name": "pokemon-evanchiu",
+  "private": true,
+  "type": "module",
+  "description": "pokemon.evanchiu.com: Pokémon tools and articles in one frontend-only SPA",
+  "homepage": "https://pokemon.evanchiu.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evanchiu/pokemon.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "assets": "node scripts/fetch-assets.js",
+    "data:dex-box-planner": "node scripts/dex-box-planner/build-data.js",
+    "verify:dex-box-planner": "node scripts/dex-box-planner/check-data.js",
+    "data:type-match": "node scripts/type-match/build.js",
+    "data:tcg": "node scripts/tcg/build-index.js",
+    "preview-images": "node scripts/link-preview-images.js"
+  },
+  "devDependencies": {
+    "marked": "^18.4.1",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1"
+  }
+}

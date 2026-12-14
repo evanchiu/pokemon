@@ -1,0 +1,25 @@
+{
+  "_about": [
+    "Overrides for flags derived from PokeAPI encounter data (scripts/lib/derive.js), keyed by national number.",
+    "A field given here replaces the derived value: versionExclusive (a version id or null), oneTime, unobtainable.",
+    "Derived flags were compared with Serebii's exclusives and unobtainable pages; entries here fix the differences that are species-level (form-only differences such as Gigantamax or regional forms are ignored).",
+    "note: shown in the tooltip. source: URLs checked. verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "151": {
+      "name": "Mew",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/heartgoldsoulsilver/unobtainable.shtml"
+      ]
+    },
+    "251": {
+      "name": "Celebi",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/heartgoldsoulsilver/unobtainable.shtml"
+      ]
+    }
+  }
+}

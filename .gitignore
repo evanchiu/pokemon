@@ -1,0 +1,9 @@
+node_modules
+dist
+# Downloaded by scripts/fetch-assets.js on dev/build
+public/img
+# PokeAPI response cache for scripts/dex-box-planner
+data/dex-box-planner/raw
+# Clone of PokemonTCG/pokemon-tcg-data, input to scripts/tcg
+data/tcg/pokemon-tcg-data
+.DS_Store

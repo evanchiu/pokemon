@@ -1,0 +1,131 @@
+{
+  "_about": [
+    "Hand-maintained flags, keyed by national number. PokeAPI has no encounter data for this game, so nothing is derived.",
+    "versionExclusive (a version id or null), oneTime, unobtainable; note shown in the tooltip; source: URLs checked; verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "480": {
+      "name": "Uxie",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "481": {
+      "name": "Mesprit",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "482": {
+      "name": "Azelf",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "483": {
+      "name": "Dialga",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "484": {
+      "name": "Palkia",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "485": {
+      "name": "Heatran",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "486": {
+      "name": "Regigigas",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "487": {
+      "name": "Giratina",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "488": {
+      "name": "Cresselia",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "490": {
+      "name": "Manaphy",
+      "oneTime": true,
+      "note": "Request reward",
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "491": {
+      "name": "Darkrai",
+      "oneTime": true,
+      "note": "Needs Brilliant Diamond/Shining Pearl save data",
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "492": {
+      "name": "Shaymin",
+      "oneTime": true,
+      "note": "Needs Sword/Shield save data",
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "493": {
+      "name": "Arceus",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "641": {
+      "name": "Tornadus",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "642": {
+      "name": "Thundurus",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "645": {
+      "name": "Landorus",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    },
+    "905": {
+      "name": "Enamorus",
+      "oneTime": true,
+      "source": [
+        "https://www.serebii.net/legendsarceus/legendary.shtml"
+      ]
+    }
+  }
+}

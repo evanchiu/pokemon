@@ -1,0 +1,86 @@
+{
+  "_about": [
+    "Overrides for flags derived from PokeAPI encounter data (scripts/lib/derive.js), keyed by national number.",
+    "A field given here replaces the derived value: versionExclusive (a version id or null), oneTime, unobtainable.",
+    "Derived flags were compared with Serebii's exclusives and unobtainable pages; entries here fix the differences that are species-level (form-only differences such as Gigantamax or regional forms are ignored).",
+    "note: shown in the tooltip. source: URLs checked. verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "10": {
+      "name": "Caterpie",
+      "versionExclusive": null,
+      "note": "Also in the Bug-Catching Contest in both versions",
+      "source": [
+        "https://www.serebii.net/gs/exclusives.shtml"
+      ]
+    },
+    "11": {
+      "name": "Metapod",
+      "versionExclusive": null,
+      "note": "Also in the Bug-Catching Contest in both versions",
+      "source": [
+        "https://www.serebii.net/gs/exclusives.shtml"
+      ]
+    },
+    "12": {
+      "name": "Butterfree",
+      "versionExclusive": null,
+      "note": "Also in the Bug-Catching Contest in both versions",
+      "source": [
+        "https://www.serebii.net/gs/exclusives.shtml"
+      ]
+    },
+    "13": {
+      "name": "Weedle",
+      "versionExclusive": null,
+      "note": "Also in the Bug-Catching Contest in both versions",
+      "source": [
+        "https://www.serebii.net/gs/exclusives.shtml"
+      ]
+    },
+    "14": {
+      "name": "Kakuna",
+      "versionExclusive": null,
+      "note": "Also in the Bug-Catching Contest in both versions",
+      "source": [
+        "https://www.serebii.net/gs/exclusives.shtml"
+      ]
+    },
+    "15": {
+      "name": "Beedrill",
+      "versionExclusive": null,
+      "note": "Also in the Bug-Catching Contest in both versions",
+      "source": [
+        "https://www.serebii.net/gs/exclusives.shtml"
+      ]
+    },
+    "123": {
+      "name": "Scyther",
+      "unobtainable": false,
+      "oneTime": false,
+      "note": "Bug-Catching Contest in National Park, repeatable",
+      "source": [
+        "https://www.serebii.net/gs/unobtainable.shtml"
+      ]
+    },
+    "127": {
+      "name": "Pinsir",
+      "unobtainable": false,
+      "oneTime": false,
+      "note": "Bug-Catching Contest in National Park, repeatable",
+      "source": [
+        "https://www.serebii.net/gs/unobtainable.shtml"
+      ]
+    },
+    "212": {
+      "name": "Scizor",
+      "unobtainable": false,
+      "oneTime": false,
+      "note": "Evolve Scyther (Bug-Catching Contest) by trading with a Metal Coat",
+      "source": [
+        "https://www.serebii.net/gs/unobtainable.shtml"
+      ]
+    }
+  }
+}

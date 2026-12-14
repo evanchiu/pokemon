@@ -1,0 +1,891 @@
+{
+ "default": "scarlet-violet",
+ "games": [
+  {
+   "id": "red-blue",
+   "name": "Red & Blue",
+   "gen": 1,
+   "year": 1998,
+   "dexes": [
+    {
+     "id": "kanto",
+     "label": "Kanto",
+     "letter": "K"
+    }
+   ],
+   "boxes": {
+    "count": 12,
+    "perBox": 20,
+    "cols": 5,
+    "rows": 4
+   },
+   "debut": [
+    1,
+    151
+   ],
+   "versions": [
+    {
+     "id": "red",
+     "name": "Red",
+     "short": "R",
+     "color": "#d63a3a",
+     "ink": "#fff"
+    },
+    {
+     "id": "blue",
+     "name": "Blue",
+     "short": "B",
+     "color": "#3a6fd6",
+     "ink": "#fff"
+    }
+   ],
+   "total": 151,
+   "firstBox": 5,
+   "debutCount": 151
+  },
+  {
+   "id": "yellow",
+   "name": "Yellow",
+   "gen": 1,
+   "year": 1999,
+   "dexes": [
+    {
+     "id": "kanto",
+     "label": "Kanto",
+     "letter": "K"
+    }
+   ],
+   "boxes": {
+    "count": 12,
+    "perBox": 20,
+    "cols": 5,
+    "rows": 4
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "yellow",
+     "name": "Yellow",
+     "short": "Y",
+     "color": "#f2c21a",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 151,
+   "firstBox": 5,
+   "debutCount": 0
+  },
+  {
+   "id": "gold-silver",
+   "name": "Gold & Silver",
+   "gen": 2,
+   "year": 2000,
+   "dexes": [
+    {
+     "id": "original-johto",
+     "label": "Johto",
+     "letter": "J"
+    }
+   ],
+   "boxes": {
+    "count": 14,
+    "perBox": 20,
+    "cols": 5,
+    "rows": 4
+   },
+   "debut": [
+    152,
+    251
+   ],
+   "versions": [
+    {
+     "id": "gold",
+     "name": "Gold",
+     "short": "G",
+     "color": "#d4a62a",
+     "ink": "#1b1130"
+    },
+    {
+     "id": "silver",
+     "name": "Silver",
+     "short": "S",
+     "color": "#b4bcc8",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 251,
+   "firstBox": 2,
+   "debutCount": 100
+  },
+  {
+   "id": "crystal",
+   "name": "Crystal",
+   "gen": 2,
+   "year": 2001,
+   "dexes": [
+    {
+     "id": "original-johto",
+     "label": "Johto",
+     "letter": "J"
+    }
+   ],
+   "boxes": {
+    "count": 14,
+    "perBox": 20,
+    "cols": 5,
+    "rows": 4
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "crystal",
+     "name": "Crystal",
+     "short": "C",
+     "color": "#5ec4d6",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 251,
+   "firstBox": 2,
+   "debutCount": 0
+  },
+  {
+   "id": "ruby-sapphire",
+   "name": "Ruby & Sapphire",
+   "gen": 3,
+   "year": 2003,
+   "dexes": [
+    {
+     "id": "hoenn",
+     "label": "Hoenn",
+     "letter": "H"
+    }
+   ],
+   "boxes": {
+    "count": 14,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    252,
+    386
+   ],
+   "versions": [
+    {
+     "id": "ruby",
+     "name": "Ruby",
+     "short": "R",
+     "color": "#c0283a",
+     "ink": "#fff"
+    },
+    {
+     "id": "sapphire",
+     "name": "Sapphire",
+     "short": "S",
+     "color": "#2a5fc0",
+     "ink": "#fff"
+    }
+   ],
+   "total": 202,
+   "firstBox": 8,
+   "debutCount": 135
+  },
+  {
+   "id": "firered-leafgreen",
+   "name": "FireRed & LeafGreen",
+   "gen": 3,
+   "year": 2004,
+   "dexes": [
+    {
+     "id": "kanto",
+     "label": "Kanto",
+     "letter": "K"
+    }
+   ],
+   "boxes": {
+    "count": 14,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "firered",
+     "name": "FireRed",
+     "short": "FR",
+     "color": "#e0552a",
+     "ink": "#fff"
+    },
+    {
+     "id": "leafgreen",
+     "name": "LeafGreen",
+     "short": "LG",
+     "color": "#3f9a32",
+     "ink": "#fff"
+    }
+   ],
+   "total": 151,
+   "firstBox": 9,
+   "debutCount": 0
+  },
+  {
+   "id": "emerald",
+   "name": "Emerald",
+   "gen": 3,
+   "year": 2005,
+   "dexes": [
+    {
+     "id": "hoenn",
+     "label": "Hoenn",
+     "letter": "H"
+    }
+   ],
+   "boxes": {
+    "count": 14,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "emerald",
+     "name": "Emerald",
+     "short": "E",
+     "color": "#24a05e",
+     "ink": "#fff"
+    }
+   ],
+   "total": 202,
+   "firstBox": 8,
+   "debutCount": 0
+  },
+  {
+   "id": "diamond-pearl",
+   "name": "Diamond & Pearl",
+   "gen": 4,
+   "year": 2007,
+   "dexes": [
+    {
+     "id": "original-sinnoh",
+     "label": "Sinnoh",
+     "letter": "S"
+    }
+   ],
+   "boxes": {
+    "count": 18,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    387,
+    493
+   ],
+   "versions": [
+    {
+     "id": "diamond",
+     "name": "Diamond",
+     "short": "D",
+     "color": "#5a7fd0",
+     "ink": "#fff"
+    },
+    {
+     "id": "pearl",
+     "name": "Pearl",
+     "short": "P",
+     "color": "#e6a6c4",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 151,
+   "firstBox": 13,
+   "debutCount": 81
+  },
+  {
+   "id": "platinum",
+   "name": "Platinum",
+   "gen": 4,
+   "year": 2009,
+   "dexes": [
+    {
+     "id": "extended-sinnoh",
+     "label": "Sinnoh",
+     "letter": "S"
+    }
+   ],
+   "boxes": {
+    "count": 18,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "platinum",
+     "name": "Platinum",
+     "short": "Pt",
+     "color": "#a8adb8",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 210,
+   "firstBox": 12,
+   "debutCount": 0
+  },
+  {
+   "id": "heartgold-soulsilver",
+   "name": "HeartGold & SoulSilver",
+   "gen": 4,
+   "year": 2010,
+   "dexes": [
+    {
+     "id": "updated-johto",
+     "label": "Johto",
+     "letter": "J"
+    }
+   ],
+   "boxes": {
+    "count": 18,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "heartgold",
+     "name": "HeartGold",
+     "short": "HG",
+     "color": "#e0b030",
+     "ink": "#1b1130"
+    },
+    {
+     "id": "soulsilver",
+     "name": "SoulSilver",
+     "short": "SS",
+     "color": "#b8c0d0",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 256,
+   "firstBox": 10,
+   "debutCount": 0
+  },
+  {
+   "id": "black-white",
+   "name": "Black & White",
+   "gen": 5,
+   "year": 2011,
+   "dexes": [
+    {
+     "id": "original-unova",
+     "label": "Unova",
+     "letter": "U"
+    }
+   ],
+   "boxes": {
+    "count": 24,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    494,
+    649
+   ],
+   "versions": [
+    {
+     "id": "black",
+     "name": "Black",
+     "short": "B",
+     "color": "#0d0d12",
+     "ink": "#fff"
+    },
+    {
+     "id": "white",
+     "name": "White",
+     "short": "W",
+     "color": "#f2f2f6",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 156,
+   "firstBox": 19,
+   "debutCount": 156
+  },
+  {
+   "id": "black-2-white-2",
+   "name": "Black 2 & White 2",
+   "gen": 5,
+   "year": 2012,
+   "dexes": [
+    {
+     "id": "updated-unova",
+     "label": "Unova",
+     "letter": "U"
+    }
+   ],
+   "boxes": {
+    "count": 24,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "black-2",
+     "name": "Black 2",
+     "short": "B2",
+     "color": "#0d0d12",
+     "ink": "#fff"
+    },
+    {
+     "id": "white-2",
+     "name": "White 2",
+     "short": "W2",
+     "color": "#f2f2f6",
+     "ink": "#1b1130"
+    }
+   ],
+   "total": 301,
+   "firstBox": 14,
+   "debutCount": 0
+  },
+  {
+   "id": "x-y",
+   "name": "X & Y",
+   "gen": 6,
+   "year": 2013,
+   "dexes": [
+    {
+     "id": "kalos-central",
+     "label": "Central Kalos",
+     "letter": "Ce"
+    },
+    {
+     "id": "kalos-coastal",
+     "label": "Coastal Kalos",
+     "letter": "Co"
+    },
+    {
+     "id": "kalos-mountain",
+     "label": "Mountain Kalos",
+     "letter": "Mo"
+    }
+   ],
+   "boxes": {
+    "count": 31,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    650,
+    721
+   ],
+   "versions": [
+    {
+     "id": "x",
+     "name": "X",
+     "short": "X",
+     "color": "#2a63c8",
+     "ink": "#fff"
+    },
+    {
+     "id": "y",
+     "name": "Y",
+     "short": "Y",
+     "color": "#d0283a",
+     "ink": "#fff"
+    }
+   ],
+   "total": 457,
+   "firstBox": 16,
+   "debutCount": 72
+  },
+  {
+   "id": "omega-ruby-alpha-sapphire",
+   "name": "Omega Ruby & Alpha Sapphire",
+   "gen": 6,
+   "year": 2014,
+   "dexes": [
+    {
+     "id": "updated-hoenn",
+     "label": "Hoenn",
+     "letter": "H"
+    }
+   ],
+   "boxes": {
+    "count": 31,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "omega-ruby",
+     "name": "Omega Ruby",
+     "short": "OR",
+     "color": "#c8283a",
+     "ink": "#fff"
+    },
+    {
+     "id": "alpha-sapphire",
+     "name": "Alpha Sapphire",
+     "short": "AS",
+     "color": "#2a58c8",
+     "ink": "#fff"
+    }
+   ],
+   "total": 211,
+   "firstBox": 24,
+   "debutCount": 0
+  },
+  {
+   "id": "sun-moon",
+   "name": "Sun & Moon",
+   "gen": 7,
+   "year": 2016,
+   "dexes": [
+    {
+     "id": "original-alola",
+     "label": "Alola",
+     "letter": "A"
+    }
+   ],
+   "boxes": {
+    "count": 32,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    722,
+    802
+   ],
+   "versions": [
+    {
+     "id": "sun",
+     "name": "Sun",
+     "short": "S",
+     "color": "#ea7a12",
+     "ink": "#fff"
+    },
+    {
+     "id": "moon",
+     "name": "Moon",
+     "short": "M",
+     "color": "#5b45c8",
+     "ink": "#fff"
+    }
+   ],
+   "total": 302,
+   "firstBox": 22,
+   "debutCount": 81
+  },
+  {
+   "id": "ultra-sun-ultra-moon",
+   "name": "Ultra Sun & Ultra Moon",
+   "gen": 7,
+   "year": 2017,
+   "dexes": [
+    {
+     "id": "updated-alola",
+     "label": "Alola",
+     "letter": "A"
+    }
+   ],
+   "boxes": {
+    "count": 32,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    803,
+    807
+   ],
+   "versions": [
+    {
+     "id": "ultra-sun",
+     "name": "Ultra Sun",
+     "short": "US",
+     "color": "#e8661a",
+     "ink": "#fff"
+    },
+    {
+     "id": "ultra-moon",
+     "name": "Ultra Moon",
+     "short": "UM",
+     "color": "#6a3ac8",
+     "ink": "#fff"
+    }
+   ],
+   "total": 403,
+   "firstBox": 19,
+   "debutCount": 5
+  },
+  {
+   "id": "lets-go",
+   "name": "Let's Go, Pikachu! & Let's Go, Eevee!",
+   "gen": 7,
+   "year": 2018,
+   "dexes": [
+    {
+     "id": "letsgo-kanto",
+     "label": "Kanto",
+     "letter": "K"
+    }
+   ],
+   "boxes": {
+    "count": 1,
+    "perBox": 1000,
+    "cols": 6,
+    "rows": null,
+    "single": "Pokémon Box"
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "lets-go-pikachu",
+     "name": "Let's Go, Pikachu!",
+     "short": "P",
+     "color": "#f2c21a",
+     "ink": "#1b1130"
+    },
+    {
+     "id": "lets-go-eevee",
+     "name": "Let's Go, Eevee!",
+     "short": "E",
+     "color": "#a86c36",
+     "ink": "#fff"
+    }
+   ],
+   "total": 153,
+   "firstBox": 1,
+   "debutCount": 0
+  },
+  {
+   "id": "sword-shield",
+   "name": "Sword & Shield",
+   "gen": 8,
+   "year": 2019,
+   "dexes": [
+    {
+     "id": "galar",
+     "label": "Galar",
+     "letter": "G"
+    },
+    {
+     "id": "isle-of-armor",
+     "label": "Isle of Armor",
+     "letter": "I"
+    },
+    {
+     "id": "crown-tundra",
+     "label": "Crown Tundra",
+     "letter": "C"
+    }
+   ],
+   "boxes": {
+    "count": 32,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    810,
+    898
+   ],
+   "versions": [
+    {
+     "id": "sword",
+     "name": "Sword",
+     "short": "Sw",
+     "color": "#2a86d6",
+     "ink": "#fff"
+    },
+    {
+     "id": "shield",
+     "name": "Shield",
+     "short": "Sh",
+     "color": "#c8306a",
+     "ink": "#fff"
+    }
+   ],
+   "total": 584,
+   "firstBox": 13,
+   "debutCount": 89
+  },
+  {
+   "id": "brilliant-diamond-shining-pearl",
+   "name": "Brilliant Diamond & Shining Pearl",
+   "gen": 8,
+   "year": 2021,
+   "dexes": [
+    {
+     "id": "original-sinnoh",
+     "label": "Sinnoh",
+     "letter": "S"
+    }
+   ],
+   "boxes": {
+    "count": 40,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "brilliant-diamond",
+     "name": "Brilliant Diamond",
+     "short": "BD",
+     "color": "#3f6fd8",
+     "ink": "#fff"
+    },
+    {
+     "id": "shining-pearl",
+     "name": "Shining Pearl",
+     "short": "SP",
+     "color": "#d06c9c",
+     "ink": "#fff"
+    }
+   ],
+   "total": 151,
+   "firstBox": 35,
+   "debutCount": 0
+  },
+  {
+   "id": "legends-arceus",
+   "name": "Legends: Arceus",
+   "gen": 8,
+   "year": 2022,
+   "dexes": [
+    {
+     "id": "hisui",
+     "label": "Hisui",
+     "letter": "H"
+    }
+   ],
+   "boxes": {
+    "count": 32,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5,
+    "label": "Pasture"
+   },
+   "debut": [
+    899,
+    905
+   ],
+   "versions": [
+    {
+     "id": "legends-arceus",
+     "name": "Legends: Arceus",
+     "short": "LA",
+     "color": "#b08d4a",
+     "ink": "#fff"
+    }
+   ],
+   "total": 242,
+   "firstBox": 24,
+   "debutCount": 7
+  },
+  {
+   "id": "scarlet-violet",
+   "name": "Scarlet & Violet",
+   "gen": 9,
+   "year": 2022,
+   "dexes": [
+    {
+     "id": "paldea",
+     "label": "Paldea",
+     "letter": "P"
+    },
+    {
+     "id": "kitakami",
+     "label": "Kitakami",
+     "letter": "K"
+    },
+    {
+     "id": "blueberry",
+     "label": "Blueberry",
+     "letter": "B"
+    }
+   ],
+   "boxes": {
+    "count": 32,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": [
+    906,
+    1025
+   ],
+   "versions": [
+    {
+     "id": "scarlet",
+     "name": "Scarlet",
+     "short": "S",
+     "color": "#d63a3a",
+     "ink": "#fff"
+    },
+    {
+     "id": "violet",
+     "name": "Violet",
+     "short": "V",
+     "color": "#8a4fd6",
+     "ink": "#fff"
+    }
+   ],
+   "total": 664,
+   "firstBox": 10,
+   "debutCount": 120
+  },
+  {
+   "id": "legends-z-a",
+   "name": "Legends: Z-A",
+   "gen": 9,
+   "year": 2025,
+   "dexes": [
+    {
+     "id": "lumiose-city",
+     "label": "Lumiose City",
+     "letter": "L"
+    },
+    {
+     "id": "hyperspace",
+     "label": "Hyperspace Lumiose",
+     "letter": "H"
+    }
+   ],
+   "boxes": {
+    "count": 32,
+    "perBox": 30,
+    "cols": 6,
+    "rows": 5
+   },
+   "debut": null,
+   "versions": [
+    {
+     "id": "legends-za",
+     "name": "Legends: Z-A",
+     "short": "ZA",
+     "color": "#2f9e78",
+     "ink": "#fff"
+    }
+   ],
+   "total": 364,
+   "firstBox": 20,
+   "debutCount": 0
+  }
+ ]
+}

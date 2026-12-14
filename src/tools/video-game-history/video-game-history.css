@@ -1,0 +1,185 @@
+/* Video Game History (from poke-regions). Scoped to .tool-video-game-history; the hero, colors
+   and fonts come from the site stylesheet. */
+
+.tool-video-game-history {
+  --tile: 120px;   /* Pokemon sprite tiles */
+  --boxart: 156px; /* game box art */
+
+  /* Sticky bar: the view switch, then links to this view's sections */
+  .history-nav {
+    display: flex; align-items: center; gap: 10px 18px; justify-content: center; flex-wrap: wrap;
+    padding: 12px 40px;
+    background: rgba(27, 17, 48, 0.92);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: var(--site-header-h); z-index: 100;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .view-switch {
+    display: flex; align-items: center; gap: 2px; flex-shrink: 0;
+    padding: 3px; border-radius: 22px; border: 1px solid var(--border); background: var(--bg);
+  }
+  .view-label {
+    font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600;
+    color: var(--muted); padding: 0 8px 0 10px;
+  }
+  .view-switch a {
+    font-size: 12px; font-weight: 600; color: var(--muted); text-decoration: none;
+    padding: 4px 12px; border-radius: 18px; white-space: nowrap; transition: all 0.2s;
+  }
+  .view-switch a:hover, .view-switch a:focus-visible { color: var(--heading); outline: none; }
+  .view-switch a:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+  .view-switch a[aria-current="page"] { color: var(--bg); background: var(--accent); }
+
+  .section-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .section-links a {
+    font-family:'Bebas Neue',sans-serif; font-size:14px; letter-spacing:0.08em;
+    color:var(--muted); text-decoration:none;
+    padding:5px 14px; border-radius:20px; border:1px solid var(--border);
+    transition:all 0.2s; white-space:nowrap;
+  }
+  .section-links a:hover, .section-links a:focus-visible { color:var(--accent); border-color:var(--accent); background:rgba(var(--accent-rgb),0.06); outline: none; }
+
+  main { max-width:1300px; margin:0 auto; padding:60px 24px 120px; }
+
+  .region {
+    scroll-margin-top: 76px; /* plus the site header, via html { scroll-padding-top } */
+    margin-bottom: 80px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .region:hover { transform:translateY(-2px); box-shadow:0 16px 60px rgba(0,0,0,0.5); }
+
+  .region-header {
+    display:flex; align-items:center; gap:20px;
+    padding:28px 36px;
+    border-bottom:1px solid var(--border);
+    position:relative; overflow:hidden;
+  }
+  .region-header::before { content:''; position:absolute; inset:0; opacity:0.05; }
+
+  .region-num { font-family:'Bebas Neue',sans-serif; font-size:72px; line-height:1; color:var(--border); min-width:80px; text-align:right; user-select:none; }
+  .region-title-block { position:relative; z-index:1; }
+  .region-gen { font-size:11px; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  .region-name { font-family:'Bebas Neue',sans-serif; font-size:clamp(36px,5vw,56px); letter-spacing:0.03em; color:var(--white); line-height:1; }
+  .region-inspo { font-size:13px; color:var(--muted); margin-top:4px; font-style:italic; }
+
+  .region-body { display:grid; grid-template-columns:1fr 1fr; gap:0; }
+  .region-col { padding:32px 36px; border-right:1px solid var(--border); }
+  .region-col:last-child { border-right:none; }
+  .region-body.games-only { grid-template-columns:1fr; }
+
+  .col-label { font-size:10px; letter-spacing:0.25em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; font-weight:600; }
+
+  .games-grid { display:flex; flex-wrap:wrap; gap:14px; }
+
+  .game-card { display:flex; flex-direction:column; align-items:center; gap:8px; width:var(--boxart); }
+
+  .game-box {
+    border-radius:8px; overflow:hidden;
+    border:2px solid var(--border);
+    background:#0e0818;
+    transition:border-color 0.2s, transform 0.2s;
+    flex-shrink:0;
+    width:100%;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .game-box:hover { border-color:var(--accent); transform:scale(1.05); }
+  .game-box img { width:100%; height:100%; object-fit:cover; display:block; }
+  .game-box .fallback {
+    display:none;
+    width:100%; height:calc(var(--boxart) - 4px);
+    align-items:center; justify-content:center;
+    padding:6px; text-align:center;
+    font-size:9px; color:var(--muted); line-height:1.3;
+  }
+  /* index.js hides a box art image that fails to load and shows its text instead */
+  .game-box.missing img { display:none; }
+  .game-box.missing .fallback { display:flex; }
+
+  .game-info { text-align:center; }
+  .game-title { font-size:11px; font-weight:600; color:var(--text); line-height:1.2; }
+  .game-meta  { font-size:10px; color:var(--muted); margin-top:2px; }
+  .badge-row  { display:flex; gap:4px; justify-content:center; margin-top:3px; flex-wrap:wrap; }
+
+  .system-badge {
+    display:inline-block; font-size:9px; font-weight:600; letter-spacing:0.06em;
+    text-transform:uppercase; padding:2px 6px; border-radius:4px;
+    background:var(--border); color:var(--muted);
+  }
+  .system-badge.alt {
+    background:transparent; border:1px dashed var(--muted); padding:1px 5px; cursor:help;
+  }
+  .region-badge {
+    display:inline-block; font-size:9px; font-weight:600; letter-spacing:0.06em;
+    text-transform:uppercase; padding:2px 6px; border-radius:4px;
+    background:rgba(224,92,92,0.12); color:var(--text); border:1px solid rgba(224,92,92,0.3);
+  }
+  .gen-badge {
+    display:inline-block; font-size:9px; font-weight:600; letter-spacing:0.06em;
+    text-transform:uppercase; padding:2px 6px; border-radius:4px;
+    background:rgba(var(--accent-rgb),0.12); color:var(--accent); border:1px solid rgba(var(--accent-rgb),0.25);
+  }
+
+  .pokemon-list { display:flex; flex-wrap:wrap; gap:16px; }
+  .pokemon-col .pokemon-list + .col-label,
+  .pokemon-col .col-note + .col-label { margin-top: 24px; }
+  .col-note { font-size:13px; color:var(--muted); margin-top:12px; font-style:italic; }
+
+  .pokemon-entry { display:flex; flex-direction:column; align-items:center; gap:4px; width:var(--tile); }
+
+  .sprite-wrap {
+    width:var(--tile); height:var(--tile);
+    background:var(--surface);
+    border:2px solid var(--border);
+    border-radius:12px;
+    display:flex; align-items:center; justify-content:center;
+    transition:border-color 0.2s, background 0.2s;
+    position:relative;
+    overflow:visible;
+  }
+  .sprite-wrap:hover { border-color:var(--accent); background:rgba(var(--accent-rgb),0.08); }
+  .sprite-wrap img { width:calc(var(--tile) - 16px); height:calc(var(--tile) - 16px); object-fit:contain; }
+
+  .poke-label { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:4px; width:100%; line-height:1.2; }
+  .poke-name { font-size:10px; color:var(--muted); text-align:left; }
+  /* margin-left:auto keeps the number right-aligned, even when it wraps to its own line */
+  .poke-num  { font-size:9px; color:var(--muted); margin-left:auto; }
+
+  .type-chip { display:inline-block; font-size:8px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; padding:1px 5px; border-radius:3px; color:#fff; }
+  .poke-type-row { display:flex; gap:3px; flex-wrap:wrap; justify-content:center; }
+
+  .t-grass{background:#5a9e4a}.t-fire{background:#c94c1c}.t-water{background:#3a7ec9}
+  .t-psychic{background:#c94080}.t-dragon{background:#5040c9}.t-steel{background:#5a6e8a}
+  .t-dark{background:#3a2e50}.t-fairy{background:#c97ab0}.t-normal{background:#6e6e6e}
+  .t-flying{background:#6e88c0}.t-electric{background:#b09020}.t-ice{background:#4a8e9e}
+  .t-rock{background:#7a6a40}.t-ghost{background:#4a3a6e}.t-fighting{background:#7a3020}
+  .t-poison{background:#6a3a8a}.t-bug{background:#6a8a20}.t-ground{background:#8a6a30}
+
+  .kanto  .region-header::before { background:linear-gradient(135deg,#e05c5c,#f7c948); }
+  .johto  .region-header::before { background:linear-gradient(135deg,#c0c0e0,#a0d0b0); }
+  .hoenn  .region-header::before { background:linear-gradient(135deg,#3a9ad9,#50d0a0); }
+  .sinnoh .region-header::before { background:linear-gradient(135deg,#7070c0,#d0a0d0); }
+  .unova  .region-header::before { background:linear-gradient(135deg,#303050,#606090); }
+  .kalos  .region-header::before { background:linear-gradient(135deg,#e070a0,#70a0e0); }
+  .alola  .region-header::before { background:linear-gradient(135deg,#f0b030,#f07050); }
+  .galar  .region-header::before { background:linear-gradient(135deg,#4060d0,#e04060); }
+  .paldea .region-header::before { background:linear-gradient(135deg,#d04030,#3080c0); }
+
+  @media(max-width:768px){
+    .history-nav { padding: 8px 0; gap: 8px; flex-direction: column; align-items: stretch; }
+    .view-switch { align-self: center; }
+    .section-links { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding: 0 12px; scrollbar-width: none; min-width: 0; max-width: 100%; }
+    .section-links::-webkit-scrollbar { display: none; }
+    .region { scroll-margin-top: 104px; }
+    .region-body{grid-template-columns:1fr;}
+    .region-col{border-right:none;border-bottom:1px solid var(--border);}
+    .region-col:last-child{border-bottom:none;}
+    .region-header{flex-direction:column;text-align:center;}
+    .region-num{font-size:48px;}
+    main{padding:40px 16px 80px;}
+  }
+}

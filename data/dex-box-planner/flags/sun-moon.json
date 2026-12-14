@@ -1,0 +1,105 @@
+{
+  "_about": [
+    "Overrides for flags derived from PokeAPI encounter data (scripts/lib/derive.js), keyed by national number.",
+    "A field given here replaces the derived value: versionExclusive (a version id or null), oneTime, unobtainable.",
+    "Derived flags were compared with Serebii's exclusives and unobtainable pages; entries here fix the differences that are species-level (form-only differences such as Gigantamax or regional forms are ignored).",
+    "note: shown in the tooltip. source: URLs checked. verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "408": {
+      "name": "Cranidos",
+      "versionExclusive": "sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "409": {
+      "name": "Rampardos",
+      "versionExclusive": "sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "410": {
+      "name": "Shieldon",
+      "versionExclusive": "moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "411": {
+      "name": "Bastiodon",
+      "versionExclusive": "moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "564": {
+      "name": "Tirtouga",
+      "versionExclusive": "sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "565": {
+      "name": "Carracosta",
+      "versionExclusive": "sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "566": {
+      "name": "Archen",
+      "versionExclusive": "moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "567": {
+      "name": "Archeops",
+      "versionExclusive": "moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "791": {
+      "name": "Solgaleo",
+      "versionExclusive": "sun",
+      "note": "Cosmoem evolves into Solgaleo in Sun",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "792": {
+      "name": "Lunala",
+      "versionExclusive": "moon",
+      "note": "Cosmoem evolves into Lunala in Moon",
+      "source": [
+        "https://www.serebii.net/sunmoon/exclusives.shtml"
+      ]
+    },
+    "801": {
+      "name": "Magearna",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/sunmoon/unobtainable.shtml"
+      ]
+    },
+    "802": {
+      "name": "Marshadow",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/sunmoon/unobtainable.shtml"
+      ]
+    }
+  }
+}

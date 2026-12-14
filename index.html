@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#130b1f">
+<meta name="description" content="Pokémon tools and articles: browse TCG cards, print decklists, super effective types, video game history, type match and a Dex Box Planner.">
+<title>pokemon.evanchiu.com</title>
+<!-- link-preview: the build rewrites this block for each tool and article (scripts/vite-plugin-link-previews.js) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="pokemon.evanchiu.com">
+<meta property="og:title" content="pokemon.evanchiu.com">
+<meta property="og:description" content="Pokémon tools and articles: browse TCG cards, print decklists, super effective types, video game history, type match and a Dex Box Planner.">
+<meta property="og:url" content="https://pokemon.evanchiu.com/">
+<meta property="og:image" content="https://pokemon.evanchiu.com/og/site.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="pokemon.evanchiu.com: Pokémon tools and articles">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /link-preview -->
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<a class="skip-link" href="#view">Skip to content</a>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="/">
+      <span class="mini-ball" aria-hidden="true"><span></span></span>
+      <span class="site-name">pokemon<span>.evanchiu.com</span></span>
+    </a>
+    <nav class="tool-switcher" aria-label="Tools">
+      <button type="button" class="switcher-button" aria-expanded="false" aria-controls="tool-menu">
+        <span class="switcher-kicker">Tool</span>
+        <span class="switcher-label" id="switcher-label">Tools</span>
+        <svg class="switcher-chevron" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="switcher-menu" id="tool-menu" hidden>
+        <ul id="tool-list"></ul>
+      </div>
+    </nav>
+    <nav class="site-nav" aria-label="Site">
+      <a href="/articles" data-section="articles">Articles</a>
+    </nav>
+  </div>
+</header>
+
+<div id="view" tabindex="-1"></div>
+
+<footer class="site-footer">
+  <p id="credits"></p>
+  <p>&copy;2026 <a href="https://evanchiu.com">Evan Chiu</a> / This is an unofficial fan site / <a href="https://github.com/evanchiu/pokemon">Source on GitHub</a></p>
+  <p>Pokémon IP &copy;1995-2026 Pokémon / Nintendo / Creatures / GAME FREAK</p>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

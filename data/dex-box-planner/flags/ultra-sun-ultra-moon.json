@@ -1,0 +1,264 @@
+{
+  "_about": [
+    "Overrides for flags derived from PokeAPI encounter data (scripts/lib/derive.js), keyed by national number.",
+    "A field given here replaces the derived value: versionExclusive (a version id or null), oneTime, unobtainable.",
+    "Derived flags were compared with Serebii's exclusives and unobtainable pages; entries here fix the differences that are species-level (form-only differences such as Gigantamax or regional forms are ignored).",
+    "note: shown in the tooltip. source: URLs checked. verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "138": {
+      "name": "Omanyte",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "139": {
+      "name": "Omastar",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "140": {
+      "name": "Kabuto",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "141": {
+      "name": "Kabutops",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "345": {
+      "name": "Lileep",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "346": {
+      "name": "Cradily",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "347": {
+      "name": "Anorith",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "348": {
+      "name": "Armaldo",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "408": {
+      "name": "Cranidos",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "409": {
+      "name": "Rampardos",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "410": {
+      "name": "Shieldon",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "411": {
+      "name": "Bastiodon",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "564": {
+      "name": "Tirtouga",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "565": {
+      "name": "Carracosta",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "566": {
+      "name": "Archen",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "567": {
+      "name": "Archeops",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "696": {
+      "name": "Tyrunt",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "697": {
+      "name": "Tyrantrum",
+      "versionExclusive": "ultra-sun",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "698": {
+      "name": "Amaura",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "699": {
+      "name": "Aurorus",
+      "versionExclusive": "ultra-moon",
+      "note": "Fossil sold only in this version",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "791": {
+      "name": "Solgaleo",
+      "versionExclusive": "ultra-sun",
+      "note": "Cosmoem evolves into Solgaleo in Ultra Sun",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "792": {
+      "name": "Lunala",
+      "versionExclusive": "ultra-moon",
+      "note": "Cosmoem evolves into Lunala in Ultra Moon",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/exclusives.shtml"
+      ]
+    },
+    "793": {
+      "name": "Nihilego",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "794": {
+      "name": "Buzzwole",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "795": {
+      "name": "Pheromosa",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "796": {
+      "name": "Xurkitree",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "797": {
+      "name": "Celesteela",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "798": {
+      "name": "Kartana",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "799": {
+      "name": "Guzzlord",
+      "oneTime": false,
+      "note": "Respawns on every visit to its Ultra Space world",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/ultrabeasts.shtml"
+      ]
+    },
+    "801": {
+      "name": "Magearna",
+      "note": "QR code event",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/unobtainable.shtml"
+      ]
+    },
+    "802": {
+      "name": "Marshadow",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/unobtainable.shtml"
+      ]
+    },
+    "807": {
+      "name": "Zeraora",
+      "note": "Event distribution only",
+      "source": [
+        "https://www.serebii.net/ultrasunultramoon/unobtainable.shtml"
+      ]
+    }
+  }
+}

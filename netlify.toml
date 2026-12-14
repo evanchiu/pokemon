@@ -1,0 +1,17 @@
+# Netlify: build with yarn, publish dist/, and answer every path the build
+# didn't produce (/dex-box-planner/x-y, /articles/welcome, ...) with the app.
+# Netlify serves a real file first when one exists, so this rewrite doesn't
+# shadow /assets, /img or /data. The build's dist/_redirects comes first: it
+# serves each tool's and article's own copy of the page, for link previews.
+
+[build]
+  command = "yarn build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,769 @@
+{
+  "_about": [
+    "Hand-maintained flags, keyed by national number. PokeAPI's SV encounter data is incomplete, so these are curated.",
+    "versionExclusive: \"scarlet\" | \"violet\" | null. Species-level only; form differences like Tauros breeds are ignored.",
+    "oneTime: a one-time static encounter or gift that can't be bred or re-caught in a single save.",
+    "limitedBreedable: a one-time gift whose species can still be bred.",
+    "source: URLs checked. 'verify' marks entries whose details could not be confirmed from a source.",
+    "Not given a Gift badge: past-generation starters. They spawn repeatedly in the Terarium after the BB League Club requests (https://www.serebii.net/scarletviolet/terariumstarters.shtml).",
+    "Run `yarn data` after editing to rebuild data/dex/scarlet-violet.json; `yarn verify --checklist` prints the review list."
+  ],
+  "species": {
+    "27": {
+      "name": "Sandshrew",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "28": {
+      "name": "Sandslash",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "37": {
+      "name": "Vulpix",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "38": {
+      "name": "Ninetales",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "190": {
+      "name": "Aipom",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "200": {
+      "name": "Misdreavus",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "207": {
+      "name": "Gligar",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "246": {
+      "name": "Larvitar",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "247": {
+      "name": "Pupitar",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "248": {
+      "name": "Tyranitar",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "316": {
+      "name": "Gulpin",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "317": {
+      "name": "Swalot",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "371": {
+      "name": "Bagon",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "372": {
+      "name": "Shelgon",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "373": {
+      "name": "Salamence",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "408": {
+      "name": "Cranidos",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "409": {
+      "name": "Rampardos",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "410": {
+      "name": "Shieldon",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "411": {
+      "name": "Bastiodon",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "424": {
+      "name": "Ambipom",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "425": {
+      "name": "Drifloon",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "426": {
+      "name": "Drifblim",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "429": {
+      "name": "Mismagius",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "434": {
+      "name": "Stunky",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "435": {
+      "name": "Skuntank",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "472": {
+      "name": "Gliscor",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "633": {
+      "name": "Deino",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "634": {
+      "name": "Zweilous",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "635": {
+      "name": "Hydreigon",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "690": {
+      "name": "Skrelp",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "691": {
+      "name": "Dragalge",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "692": {
+      "name": "Clauncher",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "693": {
+      "name": "Clawitzer",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "765": {
+      "name": "Oranguru",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "766": {
+      "name": "Passimian",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "845": {
+      "name": "Cramorant",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "874": {
+      "name": "Stonjourner",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "875": {
+      "name": "Eiscue",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "877": {
+      "name": "Morpeko",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "885": {
+      "name": "Dreepy",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "886": {
+      "name": "Drakloak",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "887": {
+      "name": "Dragapult",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "906": {
+      "name": "Sprigatito",
+      "versionExclusive": null,
+      "oneTime": false,
+      "limitedBreedable": true,
+      "source": [
+        "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      ],
+      "note": "Paldea starter: you choose one of the three at Cabo Poco; the other two need a trade or need breeding from a traded one."
+    },
+    "909": {
+      "name": "Fuecoco",
+      "versionExclusive": null,
+      "oneTime": false,
+      "limitedBreedable": true,
+      "source": [
+        "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      ],
+      "note": "Paldea starter: you choose one of the three at Cabo Poco; the other two need a trade or need breeding from a traded one."
+    },
+    "912": {
+      "name": "Quaxly",
+      "versionExclusive": null,
+      "oneTime": false,
+      "limitedBreedable": true,
+      "source": [
+        "https://www.serebii.net/scarletviolet/giftpokemon.shtml"
+      ],
+      "note": "Paldea starter: you choose one of the three at Cabo Poco; the other two need a trade or need breeding from a traded one."
+    },
+    "936": {
+      "name": "Armarouge",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "937": {
+      "name": "Ceruledge",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "984": {
+      "name": "Great Tusk",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "985": {
+      "name": "Scream Tail",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "986": {
+      "name": "Brute Bonnet",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "987": {
+      "name": "Flutter Mane",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "988": {
+      "name": "Slither Wing",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "989": {
+      "name": "Sandy Shocks",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "990": {
+      "name": "Iron Treads",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "991": {
+      "name": "Iron Bundle",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "992": {
+      "name": "Iron Hands",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "993": {
+      "name": "Iron Jugulis",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "994": {
+      "name": "Iron Moth",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "995": {
+      "name": "Iron Thorns",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "1001": {
+      "name": "Wo-Chien",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/wo-chien/",
+        "https://www.serebii.net/scarletviolet/legendary.shtml"
+      ],
+      "note": "Treasure of Ruin: single static encounter after pulling 8 stakes. Cannot breed."
+    },
+    "1002": {
+      "name": "Chien-Pao",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/chien-pao/",
+        "https://www.serebii.net/scarletviolet/legendary.shtml"
+      ],
+      "note": "Treasure of Ruin: single static encounter after pulling 8 stakes. Cannot breed."
+    },
+    "1003": {
+      "name": "Ting-Lu",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/ting-lu/",
+        "https://www.serebii.net/scarletviolet/legendary.shtml"
+      ],
+      "note": "Treasure of Ruin: single static encounter after pulling 8 stakes. Cannot breed."
+    },
+    "1004": {
+      "name": "Chi-Yu",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/chi-yu/",
+        "https://www.serebii.net/scarletviolet/legendary.shtml"
+      ],
+      "note": "Treasure of Ruin: single static encounter after pulling 8 stakes. Cannot breed."
+    },
+    "1005": {
+      "name": "Roaring Moon",
+      "versionExclusive": "scarlet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "1006": {
+      "name": "Iron Valiant",
+      "versionExclusive": "violet",
+      "oneTime": false,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml"
+      ]
+    },
+    "1007": {
+      "name": "Koraidon",
+      "versionExclusive": "scarlet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/pokedex-sv/koraidon/",
+        "https://www.serebii.net/scarletviolet/legendary.shtml"
+      ],
+      "note": "Story legendary; a second one is catchable once in Area Zero post-game. Cannot breed."
+    },
+    "1008": {
+      "name": "Miraidon",
+      "versionExclusive": "violet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/pokedex-sv/miraidon/",
+        "https://www.serebii.net/scarletviolet/legendary.shtml"
+      ],
+      "note": "Story legendary; a second one is catchable once in Area Zero post-game. Cannot breed."
+    },
+    "1009": {
+      "name": "Walking Wake",
+      "versionExclusive": "scarlet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/scarletviolet/paradoxpokemon.shtml"
+      ],
+      "note": "DLC Paradox legendary; cannot breed.",
+      "verify": "How it is obtained (believed: one-time encounter from Perrin's quest) was not confirmed. Serebii's species page returns 404 and Bulbapedia blocked automated fetches."
+    },
+    "1010": {
+      "name": "Iron Leaves",
+      "versionExclusive": "violet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/scarletviolet/paradoxpokemon.shtml"
+      ],
+      "note": "DLC Paradox legendary; cannot breed.",
+      "verify": "How it is obtained (believed: one-time encounter from Perrin's quest) was not confirmed. Serebii's species page returns 404 and Bulbapedia blocked automated fetches."
+    },
+    "1014": {
+      "name": "Okidogi",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/okidogi/"
+      ],
+      "note": "Loyal Three: single static encounter in Kitakami after Ogerpon. Cannot breed."
+    },
+    "1015": {
+      "name": "Munkidori",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/munkidori/"
+      ],
+      "note": "Loyal Three: single static encounter in Kitakami after Ogerpon. Cannot breed."
+    },
+    "1016": {
+      "name": "Fezandipiti",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/fezandipiti/"
+      ],
+      "note": "Loyal Three: single static encounter in Kitakami after Ogerpon. Cannot breed."
+    },
+    "1017": {
+      "name": "Ogerpon",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/ogerpon/"
+      ],
+      "note": "Single static encounter, Dreaded Den (Teal Mask). Cannot breed."
+    },
+    "1020": {
+      "name": "Gouging Fire",
+      "versionExclusive": "scarlet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/scarletviolet/paradoxpokemon.shtml",
+        "https://www.serebii.net/scarletviolet/thehiddentreasureofareazero/theindigodisk.shtml"
+      ],
+      "note": "Indigo Disk Paradox legendary; cannot breed.",
+      "verify": "How it is obtained (believed: one-time encounter from Perrin's quest after Indigo Disk) was not confirmed. Serebii's species page returns 404 and Bulbapedia blocked automated fetches."
+    },
+    "1021": {
+      "name": "Raging Bolt",
+      "versionExclusive": "scarlet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/scarletviolet/paradoxpokemon.shtml",
+        "https://www.serebii.net/scarletviolet/thehiddentreasureofareazero/theindigodisk.shtml"
+      ],
+      "note": "Indigo Disk Paradox legendary; cannot breed.",
+      "verify": "How it is obtained (believed: one-time encounter from Perrin's quest after Indigo Disk) was not confirmed. Serebii's species page returns 404 and Bulbapedia blocked automated fetches."
+    },
+    "1022": {
+      "name": "Iron Boulder",
+      "versionExclusive": "violet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/scarletviolet/paradoxpokemon.shtml",
+        "https://www.serebii.net/scarletviolet/thehiddentreasureofareazero/theindigodisk.shtml"
+      ],
+      "note": "Indigo Disk Paradox legendary; cannot breed.",
+      "verify": "How it is obtained (believed: one-time encounter from Perrin's quest after Indigo Disk) was not confirmed. Serebii's species page returns 404 and Bulbapedia blocked automated fetches."
+    },
+    "1023": {
+      "name": "Iron Crown",
+      "versionExclusive": "violet",
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/scarletviolet/exclusives.shtml",
+        "https://www.serebii.net/scarletviolet/paradoxpokemon.shtml",
+        "https://www.serebii.net/scarletviolet/thehiddentreasureofareazero/theindigodisk.shtml"
+      ],
+      "note": "Indigo Disk Paradox legendary; cannot breed.",
+      "verify": "How it is obtained (believed: one-time encounter from Perrin's quest after Indigo Disk) was not confirmed. Serebii's species page returns 404 and Bulbapedia blocked automated fetches."
+    },
+    "1024": {
+      "name": "Terapagos",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/terapagos/"
+      ],
+      "note": "Single static encounter in Area Zero after becoming Blueberry League Champion. Cannot breed."
+    },
+    "1025": {
+      "name": "Pecharunt",
+      "versionExclusive": null,
+      "oneTime": true,
+      "limitedBreedable": false,
+      "source": [
+        "https://www.serebii.net/pokedex-sv/pecharunt/"
+      ],
+      "note": "Gift/static encounter from the Mochi Mayhem epilogue. Cannot breed."
+    }
+  }
+}

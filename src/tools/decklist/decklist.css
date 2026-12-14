@@ -1,0 +1,188 @@
+/* Decklist (from poke.roxtar.co's deck checklist), scoped to .tool-decklist.
+   The card tiles are src/shared/tcg-cards.css; the PDFs are drawn by pdf.js. */
+
+.tool-decklist {
+  .decklist-paste {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 72px 1.5rem 96px;
+    text-align: center;
+  }
+  .page-title {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(40px, 6vw, 64px);
+    letter-spacing: 0.04em;
+    line-height: 1;
+    color: var(--heading);
+  }
+  .decklist-hint {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    max-width: 30rem;
+  }
+  .paste-btn {
+    font: inherit;
+    font-weight: 600;
+    padding: 0.8rem 1.75rem;
+    background: rgba(var(--accent-rgb), 0.12);
+    border: 1px solid var(--accent);
+    color: var(--heading);
+    border-radius: 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .paste-btn:hover { background: rgba(var(--accent-rgb), 0.24); }
+  .paste-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .deck-name-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .deck-name-field span { color: var(--muted); font-weight: 400; letter-spacing: 0.04em; text-transform: none; }
+  .deck-name-field input, .deck-name {
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 7px 14px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--heading);
+  }
+  .deck-name-field input { width: min(20rem, 80vw); text-align: center; }
+  .deck-name { width: 15rem; min-width: 0; padding: 0.35rem 0.9rem; font-size: 0.875rem; }
+  .deck-name-field input:focus-visible, .deck-name:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .deck-name::placeholder, .deck-name-field input::placeholder { color: var(--muted); font-weight: 400; }
+
+  .paste-error, .download-error { margin: 0; color: #f87171; font-size: 0.875rem; }
+  .download-error { padding: 0.75rem 1.5rem 0; }
+
+  /* ── Toolbar and player details ────────────────── */
+
+  .decklist-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 0.75rem;
+    padding: 0.7rem 1.25rem;
+    background: rgba(27, 17, 48, 0.92);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    position: sticky;
+    top: var(--site-header-h);
+    z-index: 100;
+  }
+  .deck-count { margin: 0; font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+  .toolbar-spacer { flex: 1; }
+  .back-btn, .download-btn {
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: var(--bg);
+    white-space: nowrap;
+  }
+  .back-btn { text-decoration: none; display: inline-flex; align-items: center; }
+  .back-btn:hover, .download-btn:hover { border-color: var(--accent); }
+  .download-btn { border-color: var(--accent); background: rgba(var(--accent-rgb), 0.12); color: var(--heading); }
+  .download-btn:hover { background: rgba(var(--accent-rgb), 0.24); }
+  .download-btn:disabled { opacity: 0.6; cursor: progress; }
+  .back-btn:focus-visible, .download-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .player-details {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 0.6rem 1rem;
+    padding: 0.8rem 1.5rem 0.9rem;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+  .player-details-title {
+    align-self: center;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--accent);
+    margin-right: 0.5rem;
+  }
+  .player-details-title small {
+    display: block;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .player-details label {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .player-details input, .player-details select {
+    font: inherit;
+    font-size: 13px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    color-scheme: dark;
+  }
+  .player-details input[name="name"] { width: 14rem; }
+  .player-details input[name="id"] { width: 9rem; }
+  .player-details input[name="year"] { width: 5.5rem; }
+  .division { margin: 0 0 6px; font-size: 13px; color: var(--muted); font-style: italic; }
+  .division.set { color: var(--heading); font-style: normal; font-weight: 600; }
+  .player-details input:focus-visible, .player-details select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* ── The deck's cards ──────────────────────────── */
+
+  .deck-loading { padding: 2rem 1.5rem; color: var(--muted); }
+  .deck-section { padding-top: 0.5rem; }
+  .deck-section-title {
+    max-width: 1720px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 0;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 26px;
+    letter-spacing: 0.05em;
+    color: var(--heading);
+  }
+  .deck-section-title span { color: var(--accent); margin-left: 0.3em; }
+  .deck-section .tcg-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); padding-top: 0.75rem; }
+
+  @media (max-width: 600px) {
+    .decklist-toolbar { padding: 0.6rem 0.75rem; position: static; }
+    .toolbar-spacer { display: none; }
+    .download-btn { flex: 1; padding: 0.4rem 0.6rem; }
+    .player-details { padding: 0.75rem; }
+    .player-details-title { flex-basis: 100%; }
+    .player-details label { flex: 1 1 40%; }
+    .player-details input[name="name"], .player-details input[name="id"], .player-details input[name="year"] { width: auto; }
+    .deck-name { flex: 1 1 10rem; width: auto; }
+    .deck-section-title { padding: 0.75rem 0.75rem 0; font-size: 22px; }
+    .deck-section .tcg-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  }
+}

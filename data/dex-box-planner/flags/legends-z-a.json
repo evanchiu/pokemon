@@ -1,0 +1,193 @@
+{
+  "_about": [
+    "Hand-maintained flags, keyed by national number. PokeAPI has no encounter data for this game, so nothing is derived.",
+    "versionExclusive (a version id or null), oneTime, unobtainable; note shown in the tooltip; source: URLs checked; verify: details that could not be confirmed.",
+    "Run `yarn data` after editing; `yarn verify --checklist` prints every flagged species for review."
+  ],
+  "species": {
+    "150": {
+      "name": "Mewtwo",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "380": {
+      "name": "Latias",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "381": {
+      "name": "Latios",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "382": {
+      "name": "Kyogre",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "383": {
+      "name": "Groudon",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "384": {
+      "name": "Rayquaza",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "485": {
+      "name": "Heatran",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "491": {
+      "name": "Darkrai",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "638": {
+      "name": "Cobalion",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "639": {
+      "name": "Terrakion",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "640": {
+      "name": "Virizion",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "647": {
+      "name": "Keldeo",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "648": {
+      "name": "Meloetta",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "649": {
+      "name": "Genesect",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "716": {
+      "name": "Xerneas",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "717": {
+      "name": "Yveltal",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "718": {
+      "name": "Zygarde",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "719": {
+      "name": "Diancie",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "720": {
+      "name": "Hoopa",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "721": {
+      "name": "Volcanion",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "801": {
+      "name": "Magearna",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "802": {
+      "name": "Marshadow",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    },
+    "807": {
+      "name": "Zeraora",
+      "oneTime": true,
+      "verify": "Legendary or Mythical; how it is obtained was not confirmed from a source",
+      "source": [
+        "https://www.serebii.net/legendsz-a/"
+      ]
+    }
+  }
+}
